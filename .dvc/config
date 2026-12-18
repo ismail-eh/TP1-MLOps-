@@ -1,0 +1,4 @@
+[core]
+    remote = tp1-test
+['remote "tp1-test"']
+    url = C:\Users\ismai\OneDrive\Desktop\tp1-test
